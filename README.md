@@ -117,3 +117,7 @@ func TestMyCode(t *testing.T) {
 New and small. The tests run against the fake SSSD and a fake `wbinfo`; the library has not yet been verified against a live domain. Reports from real SSSD and winbind hosts are welcome.
 
 Reverse lookups on SSSD use its uid-specific and gid-specific commands, which need SSSD 2.x.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
